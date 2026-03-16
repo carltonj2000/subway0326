@@ -9,7 +9,11 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "docker:build": "docker build -t subway0326_i .",
+    "docker:dev": "docker run --name subway0326 -d -p 8080:80 subway0326_i",
+    "docker:compose:up": "echo docker compose up -d",
+    "docker:compose:restart": "echo docker compose up -d --no-deps subway0326_i ."
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.1",
