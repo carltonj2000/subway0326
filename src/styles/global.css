@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+a {
+  @apply underline;
+}
+
+.ilc {
+  @apply flex gap-2 items-center;
+}

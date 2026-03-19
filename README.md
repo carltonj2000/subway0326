@@ -7,4 +7,5 @@ npm create astro@latest
 cd subway0326
 npx astro add tailwind
 npm install -D prettier prettier-plugin-astro
+npx astro add react
 ```
