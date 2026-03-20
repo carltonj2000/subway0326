@@ -124,7 +124,7 @@ const Top = () => {
         </tbody>
       </table>
 
-      <ul className="list-disc list-inside my-4 px-2">
+      <ul className="list-disc list-inside mt-4 mb-8 px-2">
         <li>Annie will pick up the premit Saturday as it is in her name.</li>
         <li>
           Carlton will bring ropes 50'x2 and 100'. Others will help carry.
@@ -151,28 +151,61 @@ const Top = () => {
           recommended.
         </li>
         <li>
-          <a href="https://www.adventure.plus/">Adventure Plus</a> open Saturday
-          10AM-4PM
+          <a href="https://www.adventure.plus/">Adventure Plus</a> canyoneering
+          store open Saturday 10AM-4PM
         </li>
         <li>
-          <a href="https://thedesertrat.net/">The Desert Rat</a> open Saturday
-          8AM-6PM
+          <a href="https://thedesertrat.net/">The Desert Rat</a> canyoneering
+          store open Saturday 8AM-6PM
         </li>
         <li>
           <a href="https://www.blm.gov/visit/hurricane-cliffs-trail-system">
             BLM Dispersed Camping
-          </a>
+          </a>{" "}
+          Free?
         </li>
         <li>
           <a href="https://stateparks.utah.gov/parks/sand-hollow/park-fees/">
             Sand Hollow
           </a>{" "}
-          $30
+          Camping $30
         </li>
         <li>
           <a href="https://econolodgehurricane.bookonline.com/hotel/econo-lodge-hurricane-zion-park-area">
             Econo Lodge Hurricane
-          </a>
+          </a>{" "}
+          Use Google as there are some cheap deals.
+        </li>
+        <li>
+          Optional wet canyon items. Canyoneering stores mentioned above carry
+          some items.
+          <ul className="list-disc list-inside pl-4">
+            <li>
+              <a href="https://www.lasportivausa.com/tx-canyon.html">
+                La Sportiva Tx Canyon Shoe
+              </a>
+            </li>
+            <li>
+              <a href="https://a.co/d/02PRJovs">Neoprene Socks</a>
+            </li>
+            <li>
+              <a href="https://a.co/d/05pYqAdA">Neoprene Gloves</a>
+            </li>
+            <li>
+              <a href="https://a.co/d/0a6P9sDb">Dry Packs</a> or better
+            </li>
+            <li>
+              <a href="https://www.adventure.plus/shop/Canyoneering/Drybags-and-Kegs/p/Imlay-Canyon-Keg-Large-x12765914.htm">
+                Dry Keg
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="https://zionoutfitter.com/the-narrows-rentals/">
+            Zion Outfitter
+          </a>{" "}
+          One of a number of equipment rental place.
         </li>
       </ul>
     </main>
