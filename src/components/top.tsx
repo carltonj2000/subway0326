@@ -159,24 +159,6 @@ const Top = () => {
           store open Saturday 8AM-6PM
         </li>
         <li>
-          <a href="https://www.blm.gov/visit/hurricane-cliffs-trail-system">
-            BLM Dispersed Camping
-          </a>{" "}
-          Free?
-        </li>
-        <li>
-          <a href="https://stateparks.utah.gov/parks/sand-hollow/park-fees/">
-            Sand Hollow
-          </a>{" "}
-          Camping $30
-        </li>
-        <li>
-          <a href="https://econolodgehurricane.bookonline.com/hotel/econo-lodge-hurricane-zion-park-area">
-            Econo Lodge Hurricane
-          </a>{" "}
-          Use Google as there are some cheap deals.
-        </li>
-        <li>
           Optional wet canyon items. Canyoneering stores mentioned above carry
           some items.
           <ul className="list-disc list-inside pl-4">
@@ -206,6 +188,24 @@ const Top = () => {
             Zion Outfitter
           </a>{" "}
           One of a number of equipment rental place.
+        </li>
+        <li>
+          <a href="https://www.blm.gov/visit/hurricane-cliffs-trail-system">
+            BLM Dispersed Camping
+          </a>{" "}
+          Free?
+        </li>
+        <li>
+          <a href="https://stateparks.utah.gov/parks/sand-hollow/park-fees/">
+            Sand Hollow
+          </a>{" "}
+          Camping $30
+        </li>
+        <li>
+          <a href="https://econolodgehurricane.bookonline.com/hotel/econo-lodge-hurricane-zion-park-area">
+            Econo Lodge Hurricane
+          </a>{" "}
+          Use Google as there are some cheap deals.
         </li>
       </ul>
     </main>
