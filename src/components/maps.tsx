@@ -52,7 +52,7 @@ const locations: Record<LocationE, { google: string; apple: string }> = {
 const Maps = ({ location }: { location: LocationE }) => {
   const l = locations[location];
   return (
-    <>
+    <span className="inline-block my-1.5">
       <a href={l.apple}>
         <img
           src="/AppleMaps_logo.svg"
@@ -71,7 +71,7 @@ const Maps = ({ location }: { location: LocationE }) => {
           height="20"
         />
       </a>
-    </>
+    </span>
   );
 };
 

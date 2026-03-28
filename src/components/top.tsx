@@ -15,11 +15,6 @@ const Top = () => {
         <img src="/critr3.webp" alt="rope" width={48} />
       </div>
 
-      <h2 className="font-semibold">To Resolve</h2>
-      <ul className="list-disc list-inside my-4 px-2">
-        <li>Need to select a Sunday morning meeting location</li>
-        <li>Need to select who will drive to Subway (1 - CJ, 2 - TBD)</li>
-      </ul>
       <table>
         <thead>
           <tr className="bg-stone-300 text-left">
@@ -35,14 +30,21 @@ const Top = () => {
               <p>3/28/26</p>
             </td>
             <td className="py-1 px-2">
-              <p>1:00PM/2:00UT Leave Vegas</p>
-              <p>3:00PM/4:00UT Shopping Adventure Plus &amp; The Desert Rat</p>
+              <p>12:00PM/1:00UT Leave Vegas</p>
+              <p>
+                2:00PM/3:00UT Shopping Adventure Plus{" "}
+                <M location={LocationE.AdventurePlus} />
+              </p>
+              <p>
+                3:00PM/4:00UT Shopping The Desert Rat{" "}
+                <M location={LocationE.TheDesertRat} />
+              </p>
               <p className="flex items-center">
-                6:00PM/7:00UT Arrive at Econo Lodge Hurricane{" "}
+                5:30PM/6:30UT Arrive at Econo Lodge Hurricane{" "}
                 <M location={LocationE.EconoLodge} />
               </p>
               <p>
-                6:30PM/7:30UT Eat at{" "}
+                6:00PM/7:00UT Eat at{" "}
                 <a href="https://riverrockroasters.com/">
                   River Rock Roasting Company
                 </a>{" "}
@@ -61,17 +63,13 @@ const Top = () => {
               <div>
                 <p>5:00AM/6:00UT Wake</p>
                 <p>
-                  6:15AM/7:15UT Meet at one of the following
+                  6:15AM/7:15UT Meet and carpool from
                   <ul className="list-disc list-inside my3 px-5">
-                    <li>
-                      Walmart <M location={LocationE.Walmart} />
-                    </li>
+                    {/* <li>Walmart <M location={LocationE.Walmart} /></li> */}
                     <li>
                       Davis Food And Drug <M location={LocationE.DavisFood} />
                     </li>
-                    <li>
-                      Maverik <M location={LocationE.Maverick} />
-                    </li>
+                    {/* <li>Maverik <M location={LocationE.Maverick} /></li> */}
                   </ul>
                 </p>
                 <p>
